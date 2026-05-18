@@ -24,3 +24,6 @@ Thumbs.db
 
 # Local config overrides
 application-local.properties
+
+# Claude
+.claude/

@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(dir \"c:\\\\Users\\\\KIIT0001\\\\Documents\\\\expense\")",
-      "Bash(gh auth *)"
-    ]
-  }
-}
